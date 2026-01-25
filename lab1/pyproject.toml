@@ -6,7 +6,7 @@ authors = [
     {name = "brandontzou",email = "138076050+brandontzou@users.noreply.github.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.12,<4"
 dependencies = [
     "fastapi[standard] (>=0.128.0,<0.129.0)"
 ]
