@@ -1,17 +1,21 @@
-[tool.poetry]
+[project]
 name = "src"
 version = "0.1.0"
 description = ""
-authors = ["brandontzou <138076050+brandontzou@users.noreply.github.com>"]
+authors = [
+  { name = "brandontzou", email = "138076050+brandontzou@users.noreply.github.com" }
+]
 readme = "README.md"
+requires-python = ">=3.13,<4"
+dependencies = [
+  "fastapi[standard]>=0.128.0,<0.129.0"
+]
 
-[tool.poetry.dependencies]
-python = ">=3.13,<4"
-fastapi = { version = "^0.128.0", extras = ["standard"] }
-
-[tool.poetry.group.dev.dependencies]
-pytest = "^9.0.2"
-ruff = "^0.14.11"
+[dependency-groups]
+dev = [
+  "pytest>=9.0.2,<10.0.0",
+  "ruff>=0.14.11,<0.15.0"
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
